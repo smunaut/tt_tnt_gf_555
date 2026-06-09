@@ -1,0 +1,125 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1780755498
+<< nwell >>
+rect -640 -548 640 548
+<< mvpmos >>
+rect -376 -250 -266 250
+rect -162 -250 -52 250
+rect 52 -250 162 250
+rect 266 -250 376 250
+<< mvpdiff >>
+rect -464 237 -376 250
+rect -464 -237 -451 237
+rect -405 -237 -376 237
+rect -464 -250 -376 -237
+rect -266 237 -162 250
+rect -266 -237 -237 237
+rect -191 -237 -162 237
+rect -266 -250 -162 -237
+rect -52 237 52 250
+rect -52 -237 -23 237
+rect 23 -237 52 237
+rect -52 -250 52 -237
+rect 162 237 266 250
+rect 162 -237 191 237
+rect 237 -237 266 237
+rect 162 -250 266 -237
+rect 376 237 464 250
+rect 376 -237 405 237
+rect 451 -237 464 237
+rect 376 -250 464 -237
+<< mvpdiffc >>
+rect -451 -237 -405 237
+rect -237 -237 -191 237
+rect -23 -237 23 237
+rect 191 -237 237 237
+rect 405 -237 451 237
+<< mvnsubdiff >>
+rect -608 503 608 516
+rect -608 457 -492 503
+rect 492 457 608 503
+rect -608 444 608 457
+rect -608 400 -536 444
+rect -608 -400 -595 400
+rect -549 -400 -536 400
+rect 536 400 608 444
+rect -608 -444 -536 -400
+rect 536 -400 549 400
+rect 595 -400 608 400
+rect 536 -444 608 -400
+rect -608 -457 608 -444
+rect -608 -503 -492 -457
+rect 492 -503 608 -457
+rect -608 -516 608 -503
+<< mvnsubdiffcont >>
+rect -492 457 492 503
+rect -595 -400 -549 400
+rect 549 -400 595 400
+rect -492 -503 492 -457
+<< polysilicon >>
+rect -376 371 -52 384
+rect -376 325 -363 371
+rect -65 325 -52 371
+rect -376 312 -52 325
+rect -376 250 -266 312
+rect -162 250 -52 312
+rect 52 371 376 384
+rect 52 325 65 371
+rect 363 325 376 371
+rect 52 312 376 325
+rect 52 250 162 312
+rect 266 250 376 312
+rect -376 -312 -266 -250
+rect -162 -312 -52 -250
+rect -376 -325 -52 -312
+rect -376 -371 -363 -325
+rect -65 -371 -52 -325
+rect -376 -384 -52 -371
+rect 52 -312 162 -250
+rect 266 -312 376 -250
+rect 52 -325 376 -312
+rect 52 -371 65 -325
+rect 363 -371 376 -325
+rect 52 -384 376 -371
+<< polycontact >>
+rect -363 325 -65 371
+rect 65 325 363 371
+rect -363 -371 -65 -325
+rect 65 -371 363 -325
+<< metal1 >>
+rect -595 457 -492 503
+rect 492 457 595 503
+rect -595 400 -549 457
+rect 549 400 595 457
+rect -374 325 -363 371
+rect -65 325 -54 371
+rect 54 325 65 371
+rect 363 325 374 371
+rect -451 237 -405 248
+rect -451 -248 -405 -237
+rect -344 -325 -298 325
+rect -237 237 -191 248
+rect -237 -248 -191 -237
+rect -23 237 23 248
+rect -23 -248 23 -237
+rect 191 237 237 248
+rect 191 -248 237 -237
+rect 298 -325 344 325
+rect 405 237 451 248
+rect 405 -248 451 -237
+rect -374 -371 -363 -325
+rect -65 -371 -54 -325
+rect 54 -371 65 -325
+rect 363 -371 374 -325
+rect -595 -457 -549 -400
+rect 549 -457 595 -400
+rect -595 -503 -492 -457
+rect 492 -503 595 -457
+<< properties >>
+string FIXED_BBOX -572 -480 572 480
+string gencell pfet_05v0
+string library gf180mcu
+string parameters w 2.5 l 0.545 m 1 nf 4 diffcov 100 polycov 100 guard 1 glc 1 grc 1 gtc 1 gbc 1 tbcov 100 rlcov 100 topc 1 botc 1 poverlap 0 doverlap 1 lmin 0.5 wmin 0.3 lmax 0.545 class mosfet full_metal 1 compatible {pfet_03v3 pfet_05v0 pfet_06v0}
+<< end >>

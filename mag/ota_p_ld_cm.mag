@@ -1,0 +1,99 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1780755498
+<< pwell >>
+rect -616 -456 616 456
+<< mvnmos >>
+rect -352 -200 -52 200
+rect 52 -200 352 200
+<< mvndiff >>
+rect -440 187 -352 200
+rect -440 -187 -427 187
+rect -381 -187 -352 187
+rect -440 -200 -352 -187
+rect -52 187 52 200
+rect -52 -187 -23 187
+rect 23 -187 52 187
+rect -52 -200 52 -187
+rect 352 187 440 200
+rect 352 -187 381 187
+rect 427 -187 440 187
+rect 352 -200 440 -187
+<< mvndiffc >>
+rect -427 -187 -381 187
+rect -23 -187 23 187
+rect 381 -187 427 187
+<< mvpsubdiff >>
+rect -584 411 584 424
+rect -584 365 -468 411
+rect 468 365 584 411
+rect -584 352 584 365
+rect -584 308 -512 352
+rect -584 -308 -571 308
+rect -525 -308 -512 308
+rect 512 308 584 352
+rect -584 -352 -512 -308
+rect 512 -308 525 308
+rect 571 -308 584 308
+rect 512 -352 584 -308
+rect -584 -365 584 -352
+rect -584 -411 -468 -365
+rect 468 -411 584 -365
+rect -584 -424 584 -411
+<< mvpsubdiffcont >>
+rect -468 365 468 411
+rect -571 -308 -525 308
+rect 525 -308 571 308
+rect -468 -411 468 -365
+<< polysilicon >>
+rect -352 279 -52 292
+rect -352 233 -339 279
+rect -65 233 -52 279
+rect -352 200 -52 233
+rect 52 279 352 292
+rect 52 233 65 279
+rect 339 233 352 279
+rect 52 200 352 233
+rect -352 -233 -52 -200
+rect -352 -279 -339 -233
+rect -65 -279 -52 -233
+rect -352 -292 -52 -279
+rect 52 -233 352 -200
+rect 52 -279 65 -233
+rect 339 -279 352 -233
+rect 52 -292 352 -279
+<< polycontact >>
+rect -339 233 -65 279
+rect 65 233 339 279
+rect -339 -279 -65 -233
+rect 65 -279 339 -233
+<< metal1 >>
+rect -571 365 -468 411
+rect 468 365 571 411
+rect -571 308 -525 365
+rect 525 308 571 365
+rect -350 233 -339 279
+rect -65 233 -54 279
+rect 54 233 65 279
+rect 339 233 350 279
+rect -427 187 -381 198
+rect -427 -198 -381 -187
+rect -23 187 23 198
+rect -23 -198 23 -187
+rect 381 187 427 198
+rect 381 -198 427 -187
+rect -350 -279 -339 -233
+rect -65 -279 -54 -233
+rect 54 -279 65 -233
+rect 339 -279 350 -233
+rect -571 -365 -525 -308
+rect 525 -365 571 -308
+rect -571 -411 -468 -365
+rect 468 -411 571 -365
+<< properties >>
+string FIXED_BBOX -548 -388 548 388
+string gencell nfet_06v0
+string library gf180mcu
+string parameters w 2 l 1.5 m 1 nf 2 diffcov 100 polycov 100 guard 1 glc 1 grc 1 gtc 1 gbc 1 tbcov 100 rlcov 100 topc 1 botc 1 poverlap 0 doverlap 1 lmin 0.7 wmin 0.3 class mosfet full_metal 1 compatible {nfet_03v3 nfet_05v0 nfet_06v0 nfet_06v0_nvt}
+<< end >>
