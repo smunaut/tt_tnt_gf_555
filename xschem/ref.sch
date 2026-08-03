@@ -21,7 +21,7 @@ N -80 -320 -80 -300 {lab=VDD}
 N 80 -300 80 -250 {lab=iref_snk_out}
 N 80 -300 180 -300 {lab=iref_snk_out}
 C {devices/title.sym} -390 130 0 0 {name=l1 author="Sylvain Munaut"}
-C {gf180mcuD_pr/nfet3_05v0.sym} -60 -170 0 1 {name=M1
+C {gf180mcu_fd_pr/nfet3_05v0.sym} -60 -170 0 1 {name=M1
 L=0.6u
 W=25.0u
 body=GND
@@ -36,13 +36,13 @@ sa=0 sb=0 sd=0
 model=nfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/ppolyf_u_1k_6p0.sym} -80 -270 0 0 {name=R1
+C {gf180mcu_fd_pr/ppolyf_u_1k_6p0.sym} -80 -270 0 0 {name=R1
 W=1u
 L=12.5u
 model=ppolyf_u_1k_6p0
 spiceprefix=X
 m=1}
-C {gf180mcuD_pr/ppolyf_u_1k_6p0.sym} 80 -120 0 1 {name=R2
+C {gf180mcu_fd_pr/ppolyf_u_1k_6p0.sym} 80 -120 0 1 {name=R2
 W=1u
 L=12.5u
 model=ppolyf_u_1k_6p0
@@ -50,7 +50,7 @@ spiceprefix=X
 m=1}
 C {devices/gnd.sym} 100 -120 3 1 {name=l8 lab=GND}
 C {devices/gnd.sym} -100 -270 1 0 {name=l9 lab=GND}
-C {gf180mcuD_pr/nfet3_05v0.sym} 60 -220 0 0 {name=M2
+C {gf180mcu_fd_pr/nfet3_05v0.sym} 60 -220 0 0 {name=M2
 L=0.6u
 W=12.5u
 body=GND
@@ -67,7 +67,7 @@ spiceprefix=X
 }
 C {devices/gnd.sym} -80 10 0 1 {name=l10 lab=GND}
 C {devices/gnd.sym} 80 10 0 1 {name=l11 lab=GND}
-C {gf180mcuD_pr/ppolyf_u_1k_6p0.sym} 80 -40 0 1 {name=R3
+C {gf180mcu_fd_pr/ppolyf_u_1k_6p0.sym} 80 -40 0 1 {name=R3
 W=1u
 L=12.5u
 model=ppolyf_u_1k_6p0

@@ -91,7 +91,7 @@ C {devices/gnd.sym} -280 -150 0 0 {name=l2 lab=GND}
 C {devices/gnd.sym} -190 -150 0 0 {name=l5 lab=GND}
 C {devices/lab_pin.sym} -250 0 2 1 {name=p3 sig_type=std_logic lab=in
 }
-C {gf180mcuD_pr/pfet3_05v0.sym} 600 -180 0 0 {name=M1
+C {gf180mcu_fd_pr/pfet3_05v0.sym} 600 -180 0 0 {name=M1
 L=0.5u
 W=4.0u
 body=VDPWR
@@ -106,7 +106,7 @@ sa=0 sb=0 sd=0
 model=pfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/nfet3_05v0.sym} 600 120 0 0 {name=M4
+C {gf180mcu_fd_pr/nfet3_05v0.sym} 600 120 0 0 {name=M4
 L=0.6u
 W=1.5u
 body=GND
@@ -121,7 +121,7 @@ sa=0 sb=0 sd=0
 model=nfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/pfet3_05v0.sym} 600 -80 0 0 {name=M2
+C {gf180mcu_fd_pr/pfet3_05v0.sym} 600 -80 0 0 {name=M2
 L=0.5u
 W=4.0u
 body=VDPWR
@@ -136,7 +136,7 @@ sa=0 sb=0 sd=0
 model=pfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/nfet3_05v0.sym} 600 20 0 0 {name=M3
+C {gf180mcu_fd_pr/nfet3_05v0.sym} 600 20 0 0 {name=M3
 L=0.6u
 W=1.5u
 body=GND

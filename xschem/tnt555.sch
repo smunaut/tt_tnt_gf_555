@@ -76,7 +76,7 @@ C {ota_n.sym} -170 -350 0 0 {name=x4}
 C {ota_p.sym} -170 -210 0 0 {name=x5}
 C {vdd_loc.sym} -500 -460 0 0 {name=l2 lab=VDD}
 C {gnd_loc.sym} -500 -80 0 0 {name=l3 lab=GND}
-C {gf180mcuD_pr/npolyf_u.sym} -500 -130 0 0 {name=R3
+C {gf180mcu_fd_pr/npolyf_u.sym} -500 -130 0 0 {name=R3
 W=1u
 L=17u
 model=npolyf_u
@@ -111,7 +111,7 @@ C {gnd_loc.sym} -520 -270 1 0 {name=l17 lab=GND}
 C {gnd_loc.sym} 40 -450 0 0 {name=l20 lab=GND}
 C {devices/ipin.sym} -20 -490 0 0 {name=p8 lab=reset_n sim_pinnumber=6}
 C {devices/opin.sym} 960 -360 0 0 {name=p9 lab=out sim_pinnumber=8}
-C {gf180mcuD_pr/pfet3_05v0.sym} 840 -410 0 0 {name=M1
+C {gf180mcu_fd_pr/pfet3_05v0.sym} 840 -410 0 0 {name=M1
 L=0.50u
 W=640u
 body=VDD
@@ -126,7 +126,7 @@ sa=0 sb=0 sd=0
 model=pfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/nfet3_05v0.sym} 840 -310 0 0 {name=M2
+C {gf180mcu_fd_pr/nfet3_05v0.sym} 840 -310 0 0 {name=M2
 L=0.60u
 W=240u
 body=GND
@@ -143,7 +143,7 @@ spiceprefix=X
 }
 C {gnd_loc.sym} 860 -260 0 0 {name=l23 lab=GND}
 C {vdd_loc.sym} 860 -460 0 0 {name=l24 lab=VDD}
-C {gf180mcuD_pr/nfet3_05v0.sym} 840 -170 0 0 {name=M3
+C {gf180mcu_fd_pr/nfet3_05v0.sym} 840 -170 0 0 {name=M3
 L=0.60u
 W=400u
 body=GND
@@ -166,13 +166,13 @@ C {devices/lab_wire.sym} -10 -350 0 1 {name=p10 sig_type=std_logic lab=trsh_cmp}
 C {devices/lab_wire.sym} -10 -210 0 1 {name=p12 sig_type=std_logic lab=trig_cmp}
 C {devices/lab_wire.sym} 370 -370 0 1 {name=p11 sig_type=std_logic lab=ff_rst_n}
 C {devices/lab_wire.sym} 380 -230 0 1 {name=p13 sig_type=std_logic lab=ff_set}
-C {gf180mcuD_pr/npolyf_u.sym} -500 -410 0 0 {name=R1
+C {gf180mcu_fd_pr/npolyf_u.sym} -500 -410 0 0 {name=R1
 W=1u
 L=17u
 model=npolyf_u
 spiceprefix=X
 m=1}
-C {gf180mcuD_pr/npolyf_u.sym} -500 -270 0 0 {name=R2
+C {gf180mcu_fd_pr/npolyf_u.sym} -500 -270 0 0 {name=R2
 W=1u
 L=17u
 model=npolyf_u

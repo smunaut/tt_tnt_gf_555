@@ -58,7 +58,7 @@ C {ref.sym} -290 -70 0 0 {name=x1}
 C {vdd_loc.sym} -460 -100 0 0 {name=l3 lab=VDD}
 C {devices/gnd.sym} -460 -40 0 0 {name=l4 lab=GND}
 C {devices/ammeter.sym} -120 -130 0 0 {name=Viref savecurrent=true spice_ignore=0}
-C {gf180mcuD_pr/pfet3_05v0.sym} -100 -270 0 1 {name=M12
+C {gf180mcu_fd_pr/pfet3_05v0.sym} -100 -270 0 1 {name=M12
 L=1.50u
 W=10.00u
 body=VDD

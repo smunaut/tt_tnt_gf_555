@@ -31,13 +31,13 @@ C {devices/title.sym} -480 70 0 0 {name=l1 author="Sylvain Munaut"}
 C {tnt555.sym} 70 -220 0 0 {name=x1}
 C {devices/lab_wire.sym} -220 -220 0 0 {name=p1 sig_type=std_logic lab=cap}
 C {devices/ammeter.sym} -100 -370 0 0 {name=Vmeas savecurrent=true spice_ignore=0 lvs_ignore=short}
-C {gf180mcuD_pr/ppolyf_u_1k.sym} -220 -370 0 0 {name=R1
+C {gf180mcu_fd_pr/ppolyf_u_1k.sym} -220 -370 0 0 {name=R1
 W=1u
 L=77.64u
 model=ppolyf_u_1k
 spiceprefix=X
 m=1}
-C {gf180mcuD_pr/ppolyf_u_1k.sym} -220 -270 0 0 {name=R2
+C {gf180mcu_fd_pr/ppolyf_u_1k.sym} -220 -270 0 0 {name=R2
 W=1u
 L=77.64u
 model=ppolyf_u_1k
@@ -55,7 +55,7 @@ C {vdd_loc.sym} -220 -420 0 0 {name=l3 lab=VDD}
 C {vdd_loc.sym} -100 -420 0 0 {name=l5 lab=VDD}
 C {gnd_loc.sym} -240 -370 1 0 {name=l6 lab=GND}
 C {gnd_loc.sym} -240 -270 1 0 {name=l7 lab=GND}
-C {gf180mcuD_pr/cap_nmos_03v3_b.sym} -220 -170 0 1 {name=C1
+C {gf180mcu_fd_pr/cap_nmos_03v3_b.sym} -220 -170 0 1 {name=C1
 W=10u
 L=10u
 model=cap_nmos_03v3_b

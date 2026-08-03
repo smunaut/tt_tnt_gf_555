@@ -36,7 +36,7 @@ N 360 -240 400 -240 {lab=iref_src_out}
 N -40 -410 320 -410 {lab=iref_snk_in}
 N 360 -480 360 -440 {lab=VDD}
 C {devices/title.sym} -520 40 0 0 {name=l1 author="Sylvain Munaut"}
-C {gf180mcuD_pr/pfet3_05v0.sym} -120 -210 0 0 {name=M7
+C {gf180mcu_fd_pr/pfet3_05v0.sym} -120 -210 0 0 {name=M7
 L=0.55u
 W=5.00u
 body=VDD
@@ -51,7 +51,7 @@ sa=0 sb=0 sd=0
 model=pfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/pfet3_05v0.sym} 120 -210 0 1 {name=M8
+C {gf180mcu_fd_pr/pfet3_05v0.sym} 120 -210 0 1 {name=M8
 L=0.55u
 W=5.00u
 body=VDD
@@ -66,7 +66,7 @@ sa=0 sb=0 sd=0
 model=pfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/nfet3_05v0.sym} -80 -110 0 1 {name=M9
+C {gf180mcu_fd_pr/nfet3_05v0.sym} -80 -110 0 1 {name=M9
 L=1.50u
 W=2.00u
 body=GND
@@ -81,7 +81,7 @@ sa=0 sb=0 sd=0
 model=nfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/nfet3_05v0.sym} 80 -110 0 0 {name=M10
+C {gf180mcu_fd_pr/nfet3_05v0.sym} 80 -110 0 0 {name=M10
 L=1.50u
 W=2.00u
 body=GND
@@ -96,7 +96,7 @@ sa=0 sb=0 sd=0
 model=nfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/pfet3_05v0.sym} -20 -410 0 0 {name=M11
+C {gf180mcu_fd_pr/pfet3_05v0.sym} -20 -410 0 0 {name=M11
 L=1.50u
 W=10.00u
 body=VDD
@@ -111,7 +111,7 @@ sa=0 sb=0 sd=0
 model=pfet_05v0
 spiceprefix=X
 }
-C {gf180mcuD_pr/pfet3_05v0.sym} -300 -410 0 1 {name=M12
+C {gf180mcu_fd_pr/pfet3_05v0.sym} -300 -410 0 1 {name=M12
 L=1.50u
 W=10.00u
 body=VDD
@@ -142,7 +142,7 @@ C {devices/opin.sym} 220 -160 0 0 {name=p4 lab=out sim_pinnumber=5}
 C {devices/lab_wire.sym} -40 -160 0 1 {name=p10 sig_type=std_logic lab=load}
 C {devices/lab_wire.sym} 0 -260 2 0 {name=p9 sig_type=std_logic lab=tail}
 C {devices/ammeter.sym} 0 -330 0 0 {name=Vtail savecurrent=true spice_ignore=0 lvs_ignore=short}
-C {gf180mcuD_pr/pfet3_05v0.sym} 340 -410 0 0 {name=M1
+C {gf180mcu_fd_pr/pfet3_05v0.sym} 340 -410 0 0 {name=M1
 L=1.50u
 W=10.00u
 body=VDD
